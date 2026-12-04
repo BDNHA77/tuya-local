@@ -107,6 +107,14 @@ entities:
         name: dreamlight_music_data
         type: hex
         optional: true
+  - entity: text
+    name: Ambient paint
+    category: config
+    dps:
+      - id: 61
+        type: string
+        name: value
+        optional: true
   - entity: time
     translation_key: timer
     category: config
